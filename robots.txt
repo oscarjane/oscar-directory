@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oscarjane.github.io/oscar-directory/sitemap.xml
