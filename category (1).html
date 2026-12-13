@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse Categories | Oscar Directory</title>
+  <meta name="description" content="Browse digital tools by category: hosting, website builders, SEO, design, email marketing and business tools.">
+  <meta name="theme-color" content="#0e2038">
+  <link rel="canonical" href="https://oscarjane.github.io/oscar-directory/category.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Oscar Directory">
+  <meta property="og:title" content="Browse Categories | Oscar Directory">
+  <meta property="og:description" content="Browse digital tools by category: hosting, website builders, SEO, design, email marketing and business tools.">
+  <meta property="og:url" content="https://oscarjane.github.io/oscar-directory/category.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / <a href="directory.html">Directory</a> / <span id="cat-crumb">Categories</span></p>
+        <h1 id="cat-title">Browse by category</h1>
+        <p id="cat-desc">Choose a category to see the tools in it.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:2rem">
+      <div class="container">
+        <noscript><p class="notice">Oscar Directory needs JavaScript to show its listings. Please turn JavaScript on in your browser.</p></noscript>
+        <nav aria-label="Categories" style="margin-bottom:1.2rem"><div class="chips" id="cat-links"></div></nav>
+        <div class="toolbar" id="cat-toolbar" style="grid-template-columns:1fr;max-width:320px">
+          <div class="field">
+            <label for="sort">Sort by</label>
+            <select id="sort">
+          <option value="name-asc">Name A to Z</option>
+          <option value="name-desc">Name Z to A</option>
+          <option value="newest">Newest first</option>
+          <option value="featured">Featured first</option>
+            </select>
+          </div>
+        </div>
+        <p class="form-note" style="margin:0 0 1rem">Disclosure: some buttons are affiliate links, marked "(affiliate link)". We may earn a commission if you buy through them, at no extra cost to you. <a href="affiliate-disclosure.html">Learn more</a>.</p>
+        <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
+        <div class="grid" id="results"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
