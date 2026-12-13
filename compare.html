@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compare Digital Tools | Oscar Directory</title>
+  <meta name="description" content="Compare digital tools side by side on Oscar Directory: category, summary, pricing, rating and features.">
+  <meta name="theme-color" content="#0e2038">
+  <link rel="canonical" href="https://oscarjane.github.io/oscar-directory/compare.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Oscar Directory">
+  <meta property="og:title" content="Compare Digital Tools | Oscar Directory">
+  <meta property="og:description" content="Compare digital tools side by side on Oscar Directory: category, summary, pricing, rating and features.">
+  <meta property="og:url" content="https://oscarjane.github.io/oscar-directory/compare.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Compare tools</h1>
+        <p>Pick two tools to see them side by side. Details we have not checked yet are marked as not verified.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:2rem">
+      <div class="container">
+        <noscript><p class="notice">Oscar Directory needs JavaScript to show its listings. Please turn JavaScript on in your browser.</p></noscript>
+        <div class="compare-pick">
+          <div class="field">
+            <label for="compare-a">First tool</label>
+            <select id="compare-a"></select>
+          </div>
+          <div class="field">
+            <label for="compare-b">Second tool</label>
+            <select id="compare-b"></select>
+          </div>
+        </div>
+        <div id="compare-root" role="status" aria-live="polite"></div>
+
+        <h2 style="margin-top:2.2rem">Popular comparisons</h2>
+        <ul id="popular-compare"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

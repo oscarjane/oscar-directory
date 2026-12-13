@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oscar Directory | Discover the Best Digital Tools for Your Business</title>
+  <meta name="description" content="Explore trusted software, website services and business tools. Browse hosting, website builders, SEO, design and email marketing tools, and compare them side by side.">
+  <meta name="theme-color" content="#0e2038">
+  <link rel="canonical" href="https://oscarjane.github.io/oscar-directory/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Oscar Directory">
+  <meta property="og:title" content="Oscar Directory | Discover the Best Digital Tools for Your Business">
+  <meta property="og:description" content="Explore trusted software, website services and business tools to help you work smarter and grow faster.">
+  <meta property="og:url" content="https://oscarjane.github.io/oscar-directory/">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main">
+    <noscript><div class="container section"><p class="notice">Oscar Directory needs JavaScript to show its listings. Please turn JavaScript on in your browser.</p></div></noscript>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">Discover the Best Digital Tools for Your Business</h1>
+        <p class="hero-lead">Explore trusted software, website services and business tools to help you work smarter and grow faster.</p>
+        <form class="search-form" action="directory.html" method="get" role="search">
+          <label class="visually-hidden" for="home-search">Search digital tools</label>
+          <input class="search-input" id="home-search" type="search" name="q" placeholder="Search tools, e.g. hosting or email" autocomplete="off">
+          <button class="search-btn" type="submit">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="cat-heading" style="padding-top:2.75rem">
+      <div class="container">
+        <div class="section-head"><h2 id="cat-heading">Popular categories</h2><a href="category.html">All categories</a></div>
+        <div class="grid" id="home-categories"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-head"><h2 id="featured-heading">Featured digital tools</h2><a href="directory.html">View the full directory</a></div>
+        <div class="grid" id="featured-tools"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="recent-heading">
+      <div class="container">
+        <div class="section-head"><h2 id="recent-heading">Recently added tools</h2></div>
+        <div class="grid" id="recent-tools"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="compare-heading">
+      <div class="container">
+        <div class="section-head"><h2 id="compare-heading">Popular comparisons</h2><a href="compare.html">Build your own comparison</a></div>
+        <div class="grid" id="popular-comparisons"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="guides-heading">
+      <div class="container">
+        <div class="section-head"><h2 id="guides-heading">Guides and articles</h2></div>
+        <div class="grid" id="home-guides"></div>
+      </div>
+    </section>
+
+    <section class="newsletter" aria-labelledby="news-heading">
+      <div class="container">
+        <h2 id="news-heading">Get new tools and guides by email</h2>
+        <p>Join the Oscar Directory newsletter. We will only email you about new listings and guides.</p>
+        <form class="form" data-form="newsletter" novalidate>
+          <div class="field">
+            <label for="news-email">Email address</label>
+            <input id="news-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com">
+          </div>
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+          <p class="form-note">By subscribing you agree to our <a href="privacy.html" style="color:#ffd681">privacy policy</a>. You can unsubscribe at any time.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
